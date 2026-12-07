@@ -26,4 +26,4 @@
 Get the latest version of the tool and start fixing game stutters immediately:
 
 👉 **[Download from Releases](../../releases)**
-                         
+                          
